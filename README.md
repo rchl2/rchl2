@@ -1,6 +1,6 @@
 ##  Hey!
 
-Software engineer and technical lead with 11 years of experience architecting and building solutions across edu-tech, e-commerce, and digital platforms. Proven track record of taking greenfield products from zero to scale, leading small engineering teams, and aligning technical execution directly with business goals.
+Product engineer and technical lead with 11 years of experience architecting and building solutions across edu-tech, e-commerce, and digital platforms. Proven track record of taking greenfield products from zero to scale, leading small engineering teams, and aligning technical execution directly with business goals.
 
 ##  Core technologies & Expertise:
 Always open to continuous learning and growth in whatever areas the team needs.

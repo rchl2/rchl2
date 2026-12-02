@@ -5,7 +5,7 @@ Product engineer and technical lead with 11 years of experience architecting and
 ##  Core technologies & Expertise:
 Always open to continuous learning and growth in whatever areas the team needs.
 
-Backend: PHP (framework-less & Laravel), JavaScript / TypeScript, Node.js, Python,
+Backend: JavaScript, TypeScript, Node.js, PHP (framework-less & Laravel), Python.
 Front & Mobile: Vue, React, React Native (iOS & Android), Expo.
 Infra: Basic infra - Docker, Kubernetes, Ci/CD (Helm & Flux), Grafana. Mostly bare-metal & cloud setups.
 AI: GenAI, LLM & agents orchestration, Vector Databases (Qdrant), basic context & harness engineering.
